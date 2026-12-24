@@ -12,12 +12,12 @@
 #include <string>
 
 #if defined(ARDUINO)
-    #include <Arduino.h>
+#include <Arduino.h>
 #else
-    #include "freertos/FreeRTOS.h"
-    #include "freertos/task.h"
-    #include "driver/uart.h"
-    #include "esp_log.h"
+#include "freertos/FreeRTOS.h"
+#include "freertos/task.h"
+#include "driver/uart.h"
+#include "esp_log.h"
 #endif
 
 #define UNIT_ASR_BAUD 115200

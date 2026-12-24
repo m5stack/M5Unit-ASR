@@ -21,8 +21,8 @@ ASRUnit asr;
 // #define MODULE_ASR
 
 #ifdef MODULE_ASR
-    #define MODULE_ASR_TX_PIN 27
-    #define MODULE_ASR_RX_PIN 34
+#define MODULE_ASR_TX_PIN 27
+#define MODULE_ASR_RX_PIN 34
 #endif
 
 void setup()
