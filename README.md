@@ -16,7 +16,7 @@ The following wake-up or command words are built into the Unit ASR factory firmw
 
 ## Related Link
 
-- [Unit ASR - Document & Datasheet](https://docs.m5stack.com/en/unit/Unit-ASR)
+- [Unit ASR - Document & Datasheet](https://docs.m5stack.com/en/unit/Unit_ASR)
 - [Unit ASR - Custom Firmware & Burn Tutorial](http://docs.m5stack.com/en/guide/offline_voice/unit_asr/firmware)
 
 ## License
